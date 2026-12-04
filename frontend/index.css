@@ -25,3 +25,26 @@
 .card button:hover{
     background-color: blue;
 }
+.nav
+{
+    border:solid;
+    border-color: black;
+    padding:20px;
+    background-color: bisque;
+    color: black;
+    text-align:center;
+
+}
+.nav a{
+    color:black;
+    padding:5px;
+    text-decoration: none;
+}
+.nav a:hover
+{
+    color: blue;
+}
+
+body{
+    margin:0px;
+}
